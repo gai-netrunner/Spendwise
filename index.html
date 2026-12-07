@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +10,9 @@
 <body>
 
     <header>
+        <img src="https://placehold.co/100x100/174a3a/ffffff?text=S"
+             alt="Spendwise Logo" class="logo">
+
         <h1>Spendwise</h1>
         <p>Track your expenses. Manage your money.</p>
     </header>
@@ -19,20 +23,25 @@
 
             <form>
                 <label for="expense-name">Expense Name</label>
-                <input type="text" id="expense-name" placeholder="Enter expense name">
+                <input type="text" id="expense-name"
+                       placeholder="Enter expense name">
 
-                <label for="amount">Amount (KSh)</label>
-                <input type="number" id="amount" placeholder="Enter amount">
+                <label for="expense-amount">Amount (KSh)</label>
+                <input type="number" id="expense-amount"
+                       placeholder="Enter amount">
 
-                <label for="category">Category</label>
-                <select id="category">
+                <label for="expense-category">Category</label>
+                <select id="expense-category">
                     <option value="">Select category</option>
-                    <option>Food</option>
-                    <option>Transport</option>
-                    <option>Rent</option>
-                    <option>Entertainment</option>
-                    <option>Other</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Rent">Rent</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Other">Other</option>
                 </select>
+
+                <label for="expense-date">Date</label>
+                <input type="date" id="expense-date">
 
                 <button type="button">Add Expense</button>
             </form>
@@ -44,30 +53,67 @@
             <table>
                 <thead>
                     <tr>
-                        <th>Expense</th>
-                        <th>Category</th>
+                        <th>Name</th>
                         <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
                     </tr>
                 </thead>
 
                 <tbody>
                     <tr>
                         <td>Lunch</td>
-                        <td>Food</td>
                         <td>KSh 300</td>
+                        <td>Food</td>
+                        <td>2026-12-01</td>
                     </tr>
                     <tr>
                         <td>Bus Fare</td>
-                        <td>Transport</td>
                         <td>KSh 150</td>
+                        <td>Transport</td>
+                        <td>2026-12-02</td>
                     </tr>
                     <tr>
                         <td>Electricity</td>
-                        <td>Rent</td>
                         <td>KSh 500</td>
+                        <td>Rent</td>
+                        <td>2026-12-03</td>
+                    </tr>
+                    <tr>
+                        <td>Movie Ticket</td>
+                        <td>KSh 800</td>
+                        <td>Entertainment</td>
+                        <td>2026-12-04</td>
+                    </tr>
+                    <tr>
+                        <td>Groceries</td>
+                        <td>KSh 1,200</td>
+                        <td>Food</td>
+                        <td>2026-12-05</td>
                     </tr>
                 </tbody>
             </table>
+        </section>
+
+        <section class="video-section">
+            <h2>Learn to Manage Your Money</h2>
+
+            <iframe
+                src="https://www.youtube.com/embed/HQzoZfc3GwQ"
+                title="Personal Finance Education Video"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="about-section">
+            <details>
+                <summary>About Spendwise</summary>
+                <p>
+                    Spendwise helps you record, organize, and monitor
+                    your daily expenses so you can make better financial
+                    decisions.
+                </p>
+            </details>
         </section>
     </main>
 
