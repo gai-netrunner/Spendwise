@@ -1,10 +1,27 @@
-h1 {
-    color:green;
-    font-size: 2em;
-    align-content: center;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.input-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.expense-section {
+    background-color: #e8f0fe;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1, h2 {
+    text-align: center;
 }
 
 p {
-    color: black;
-    align-items: center;
+    text-align: center;
 }
